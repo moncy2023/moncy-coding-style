@@ -1,0 +1,2 @@
+# 统一换行，避免 Windows/macOS 来回切换产生整文件 diff（PLT-05）
+* text=auto eol=lf
